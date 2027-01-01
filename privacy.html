@@ -10,7 +10,12 @@
 <h1>Privacy Policy</h1>
 <p>Gmail LINE Assistant is a personal tool used only by its owner, on the owner's own Google account.</p>
 <h2>Data accessed</h2>
-<p>The app requests read-only access to Gmail (<code>gmail.readonly</code>). It reads the sender, subject and text of new inbox messages.</p>
+<p>The app requests the following access to the owner's Google account:</p>
+<ul>
+<li>Read-only access to Gmail messages (<code>gmail.readonly</code>): it reads the sender, subject and text of new inbox messages, and searches mail when the owner asks. It cannot send, change or delete messages.</li>
+<li>Gmail settings and labels (<code>gmail.settings.basic</code>, <code>gmail.labels</code>): it creates and removes filters, and the label they apply, so that mail from senders the owner chooses skips the inbox. Each filter is created only after the owner confirms it.</li>
+<li>Google Calendar events (<code>calendar.events</code>): it lists, adds, changes and deletes events on the owner's primary calendar at the owner's request, and sends the owner daily reminders.</li>
+</ul>
 <h2>How data is used</h2>
 <ul>
 <li>Message metadata and a truncated portion of the message text are sent to the OpenAI API solely to decide whether the message should trigger a notification.</li>
